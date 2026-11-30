@@ -1,0 +1,9 @@
+{
+  "model": "vgg_seq2seq",
+  "clahe_clip": 0.0,
+  "sharpen": 0.0,
+  "gamma": 0.7216,
+  "pad_ratio": 0.0221,
+  "test_wer_before": 20.14,
+  "test_wer_after": 21.68
+}

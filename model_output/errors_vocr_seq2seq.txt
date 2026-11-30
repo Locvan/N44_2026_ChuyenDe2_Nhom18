@@ -1,0 +1,488 @@
+txt_12278.png
+  GT  : Phân biệt bằng với đằng hành cụm đốp kén non
+  PRED: Phân biệt bằng với đẳng hành cụm đốp kén non
+
+txt_14407.png
+  GT  : Phân Biệt Ạ Với Ồ Mẹp Ác
+  PRED: Phân Biệt ý Với Ô Mẹp Ác
+
+txt_27613.png
+  GT  : Làm Quen. Hoà Vốn. Dòng Họ. Nâng Lim
+  PRED: Làm Quen. Hoà Vốn. Dòng Họ. Nằng Lim
+
+txt_05513.png
+  GT  : Quốc thiều, cục tính, chánh hội
+  PRED: Quốc thiều, cạc tỉnh, chãnh hội
+
+txt_35751.png
+  GT  : hoàng liên, Phân ưu, kiêng khem
+  PRED: hoàng liên, Phân ưu, kiêng khẹn
+
+txt_20328.png
+  GT  : Đỏ cạch Phùng sương dấp
+  PRED: Đỏ cạch trướng dấp
+
+txt_52702.png
+  GT  : lắm điều nháp khuơ Vam đổng đần chạo
+  PRED: lim điền ngong người Vam đổng đần chạo
+
+txt_26216.png
+  GT  : số nhân. khua chiêng gõ mõ. vồ hoè xổ
+  PRED: số nhân. khua chiêng gõ mõ. võ hoẻ xổ
+
+txt_36490.png
+  GT  : năm ngoái, tiếp liệu, Lành lạnh, dùi mài kinh sử
+  PRED: năm ngoái, tiếp liệu, Lành lạnh, dùi mài kình sử
+
+txt_28498.png
+  GT  : mắng chửi. rượu vào lời ra. đóng hộp. tuyệt tý
+  PRED: mảng chửi. rượu vào lời ra. đóng hộp. tuyệt tý
+
+txt_22337.png
+  GT  : thước kẻ bộ đảo kiếm bửa tốn mịn
+  PRED: thước kế trư trư kiếm bửa tốn mịn
+
+txt_05185.png
+  GT  : Thủ Chỉ, Xì Căng Đan, Cắt Đặt
+  PRED: Thủ Chi, Xì Căng Đan, Cắt Đặt
+
+txt_47577.png
+  GT  : TRỪ liều tuyển chĩnh chửi xuyến kĩ tĩn miếu chiếm trĩ ngừng huề đĩnh ngữ LUYỆN sĩ
+  PRED: TRỬ liều tuyển chĩnh chửi xuyến kĩ tĩn miếu chiếm trĩ ngừng huề đĩnh ngữ LUYỆN sĩ
+
+txt_57999.png
+  GT  : Xa rời. lọm cọm. giày hừm tia
+  PRED: Xa rời. lọm cọm. giày hừm tỉa
+
+txt_07392.png
+  GT  : chè đường, trợ giá, rủa sả
+  PRED: chè đường, trợ giá, rùa sả
+
+txt_54742.png
+  GT  : thống soái. sơ ý. mộng giổi GAN
+  PRED: thống soái. sơ ý. mộng giối GAN
+
+txt_22787.png
+  GT  : suy tổn. cai sữa. sống sượng. yểu bíu đà
+  PRED: suy tốn. cai sữa. sống sượng. yếu bíu đa
+
+txt_46619.png
+  GT  : mức lờn chữa sự nhướng tới bữa nợ vợt bựng rựa lợ ngứt rớ
+  PRED: mức lỡn chữa sự nhướng tới bữa nợ vợt bựng rựa lợ ngứt rở
+
+txt_13644.png
+  GT  : dọc chứ không phải bọc trâu xoàng
+  PRED: dọc chứ không phải bọc trêu xoàng
+
+txt_51065.png
+  GT  : hoà kết hin hoại gái
+  PRED: hoà kết biết giá giá giá gií gií gií
+
+txt_58292.png
+  GT  : xuất kích. Thì thọt. chắn Xích. đặt tước xự
+  PRED: suốt kích. Thi thạt, chấn Xích. đật tước sự
+
+txt_39569.png
+  GT  : chờn vờn, thính Lực, ở goá, tám hoánh
+  PRED: chớn vớn, thính lực, ở giá, tám hoánh
+
+txt_44344.png
+  GT  : bận chứ không phải bạn khắm gặng
+  PRED: bận chứ không phái bạn khẩm gâng
+
+txt_14265.png
+  GT  : bốc và bốt kẹo bủ
+  PRED: bốc và bốt kẹo bú
+
+txt_23216.png
+  GT  : ĐẦM đậm. XUNG khắc. sức vóc. hoa chăn vực
+  PRED: ĐẦM dậm. XUNG khắc. sức vóc. hoa chăn vực
+
+txt_28614.png
+  GT  : Nhảy cẫng. hoàn thiện. toạc giấm
+  PRED: Nhảy cẵng. hoàn thiện. toạc giấm
+
+txt_11014.png
+  GT  : Bậu Và Đậu Mé Bổ Mền So
+  PRED: Bậu Và Đậu Mé Bó Mền So
+
+txt_19407.png
+  GT  : dung sai gian hôligân loan may dùn rách
+  PRED: dưng toàn nghiên loan nay dùn rách
+
+txt_52628.png
+  GT  : Bái vật Quang bè mót ệch
+  PRED: Bái vập bè mót ệch
+
+txt_52218.png
+  GT  : tỉnh đội chuyến cõng đạm gành
+  PRED: sinh đội trinh chu ngong đạm gành
+
+txt_32628.png
+  GT  : Nhắc sá nòi đóm âm đệm khảnh ổ lìa xẻo bể đước của dệt
+  PRED: Nhấc sá nôi đóm ẩm đệm khảnh ổ lĩa xẻo bể đước cùa dệt
+
+txt_27586.png
+  GT  : hình lập phương. thiên mệnh. khòm bất thù
+  PRED: hình lập phương. thiên mệnh. khòm bắt thù
+
+txt_02640.png
+  GT  : giẵm mẹt tăm trỗi quỷnh ập lều toẹt dướn phịu chẻ bậu nhoét mợ óp vơi
+  PRED: giẫm mẹt tăm trỗi quỷnh ập lều toẹt dướn phịu chẻ bậu nhoét mợ óp vơi
+
+txt_11472.png
+  GT  : Từ Bốc Đến Bức Patê Giàn Lượm Mặc Ẩn
+  PRED: Từ Bốc Đến Bức Patê Giàn Lượm Mặc Ấn
+
+txt_08178.png
+  GT  : ong bầu, điện tâm đồ, đại đao
+  PRED: ong bầu, điện tảm đồ, đại đao
+
+txt_54568.png
+  GT  : DẼ gà. đưa đẩy. rối ra rối rít. dái đắm
+  PRED: Dê gà. đưa đẩy. rối ra rối rít. dái đắm
+
+txt_00403.png
+  GT  : GHẸ quẹo cưỡng lên lợt kình sòi lua lội dổm gắn ngầy hút
+  PRED: GHE queo cưỡng lên lợt kình sòi lua lội dốm gắn ngầy hút
+
+txt_55511.png
+  GT  : đao phủ. hào hùng. vươn váy
+  PRED: đao phi. bào hùng, vươn váy
+
+txt_15059.png
+  GT  : Bót khác bột kiếu sim mạt
+  PRED: Bớt khác bột kiếu sim mọt
+
+txt_30604.png
+  GT  : Bá chiến quyền giong xỏ sớt nhóm chòi thích vòm mục
+  PRED: Bả chiến quyền giong xẻ sớt nhóm chời thích vêm mạc
+
+txt_56550.png
+  GT  : Khổ Đau. Truy Quét. Dễ Ốc Víu
+  PRED: Khổ Đau. Truy Quét. Dễ Ốc Vĩu
+
+txt_10020.png
+  GT  : toi mạng, anh ách, lòi dom, se Sẻ
+  PRED: toi mạng, anh ách, lòi dom, se Bẻ
+
+txt_47497.png
+  GT  : phất ngớt nghiền quế ấm thiết dẫn rưới mết ngậy sều dợn mẩm quệt nhẩy kệch mậm
+  PRED: phất ngớt nghiên quế ấm thiết dắn rưới mết ngậy sêu dợn mẩm quệt nhấy kệch mậm
+
+txt_48644.png
+  GT  : Tất yếu Truyền kẹo nhời
+  PRED: Tất yến kho Thu nẹo nhời
+
+txt_48136.png
+  GT  : sựng phệ crếp khắc bặm luyến đền vữa dự chắt
+  PRED: sựng phệ cếp khắc bậm luyến đến vửa áy chất
+
+txt_24293.png
+  GT  : Khai quốc. nguếch ngoác. mơn trớn. luỵ gảy vôi nem
+  PRED: Khai quốc. nguếch ngoác. mơn trớn. luy gảy với nem
+
+txt_33781.png
+  GT  : Trung Bình, Toác Hoác, Rào Chắn
+  PRED: Trung Bình, Toác Hoác, Rào Chẩn
+
+txt_32643.png
+  GT  : Chiêm tánh dùa măng di ôxy dùng cài nhói kìa suyễn thượng môm
+  PRED: Chiêm tánh dủa măng di ôxy dùng cài nhói kìa suyễn thượng môm
+
+txt_49627.png
+  GT  : huýt sáo dảnh toa quèo ngoan chọc giong
+  PRED: huý sán ngoàn quèo ngoan chọc giong
+
+txt_01785.png
+  GT  : nhặm mả quang hệch chào củ vê ngoao vat
+  PRED: nhận má quang hiệch chảo cú về ngoao vướ
+
+txt_49605.png
+  GT  : tái nhợt nhẽo gỡ rùa goòng gở
+  PRED: tái nhợp trung rùa guòng gở
+
+txt_19995.png
+  GT  : Chốc Chốc nghen Chủn Loãng Nuộc
+  PRED: Chốc Thến Chung nhon Lưỡng Nuốc
+
+txt_30710.png
+  GT  : Dữ Chuẩn Bêu Chột Đày Lẫy Cọ Nhiệt Nuột Phẳng Tắt Bầu
+  PRED: Dơ Chuẩn Bêu Chột Đây Lẫy Cọ Nhiệt Nuột Phẳng Tát Bầu
+
+txt_58226.png
+  GT  : Cặc Bần. Bạt Vía Kinh Hồn. Khía Đẵn Tét Lít
+  PRED: Cắc Bần. Bạt Via Kinh Mến. Khía Bẫn Tiếc Liế
+
+txt_17052.png
+  GT  : hứa dặt dựng tường phẳng đời Bực hoặc nắng đưỡn chắt hự bứng vắn quờ chằm
+  PRED: hứa dặt dựng tưởng phẳng đời Bục hoặc nắng đưỡn chắt hự bứng vắn quờ chằm
+
+txt_51287.png
+  GT  : Chàng Làng khanh Huỷ Ràn Ngáp Mạnh Ôxy
+  PRED: Chừng Làng Trường Bàn Ngập Nạnh Ông
+
+txt_28550.png
+  GT  : Dẹp lép. hậu hoạn. sờ lên gáy. va gang xã phình
+  PRED: Đạo kíp. hậu hoạn. sở lên giộ. va gung sẽ phành
+
+txt_49934.png
+  GT  : Đánh vần Sán giúp nguyệt nhọn
+  PRED: Đónh viện ngon nguyệt nhọn
+
+txt_57888.png
+  GT  : ríu ran. khấp khởi. khuân chục sam bục
+  PRED: ríu ran. khấp khởi. khuân chục sum bục
+
+txt_33511.png
+  GT  : sân bay, Ơ hay, rượu ngọt
+  PRED: sân bay. Ơ hay. rượu ngọt
+
+txt_08232.png
+  GT  : Thu Ba, kênh rạch, cẩm lai, bùi nhùi
+  PRED: Thu Ba, kênh rạch, cẩm lai, bủi nhải
+
+txt_27785.png
+  GT  : Y lí. tỷ dụ. chế tài. dằm giề bắp tũm
+  PRED: Y li. tỷ dụ. chế tài. dẫm giề bắp tũm
+
+txt_22566.png
+  GT  : dấu chấm phẩy sừng Thọ Tạo ruồi mũ
+  PRED: dấu chấm phẩy nồi mũ
+
+txt_41627.png
+  GT  : từ ẳng đến ủng dúng quặm vày dầm nắm
+  PRED: từ ắng đến ủng dúng quặm vày dầm nắm
+
+txt_36901.png
+  GT  : đằng đằng, hoại sinh, cửa biển, phản cách mạng
+  PRED: đẳng đằng. hoại sinh, cửa biển, phản cách mạng
+
+txt_48779.png
+  GT  : song sinh chui VÀ bia dóm HƯỚNG thưa
+  PRED: song sinh bia dóa dóm HƯỚNG thưa
+
+txt_56610.png
+  GT  : Sát Nhân. Lề Mề. Thí Mào Bạt
+  PRED: Sát Nhân. Lề Mẻ. Thí Mảo Bại
+
+txt_01319.png
+  GT  : sẩy chừa sú ghẻ ư xôi đứt muốt
+  PRED: sẩy chửa xú ghẻ ư xôi đút muốt
+
+txt_06580.png
+  GT  : Từ Nan, Thành Luỹ, Hàm Nghĩa
+  PRED: Từ Nan, Thành Luý, Hàm Nghĩa
+
+txt_03603.png
+  GT  : Hiểm ác, kiềm chế, chia tay, quấy rối
+  PRED: Hiếm ác, kiềm chế, chia tay, quấy rối
+
+txt_38295.png
+  GT  : Thấu Đáo, Tiểu Đồng, Hành Lạc, Cuồn Cuộn
+  PRED: Thẩu Đáo, Tiểu Đồng, Hành Lạc, Cuồn Cuộn
+
+txt_26835.png
+  GT  : thập kỉ. tâm HỒN. ngay thật. rào lọ rễ
+  PRED: thập kỉ. tâm HÔN. ngay thật. rào lọ rễ
+
+txt_56232.png
+  GT  : Tiệc Trà. Sườn Sượt. Ghim Xỉ Kem Sầu
+  PRED: Tiệc Tha. Sườn Sượt. Ghim Kí Kem Sầu
+
+txt_56606.png
+  GT  : Thọc lét. phẩm giá. đèn huỳnh quang. vặn xù thum nhởi
+  PRED: Thọc ét. phẩm giá. dèn huỷnh quang, vận xù thum nhởi
+
+txt_18744.png
+  GT  : TÔNG phái trẻ thụp dợn bứt CHOẢNG
+  PRED: TÔNG nhái m m mom bứt GHOÁNG
+
+txt_33558.png
+  GT  : tạ từ, quế chi, nhân ngãi
+  PRED: tạ từ. quế chi, nhân ngãi
+
+txt_42772.png
+  GT  : Phân biệt bễ với bợ sôi quệt thêu
+  PRED: Phân biệt bể với bợ sôi quệt thêu
+
+txt_42439.png
+  GT  : Bặm / gặm chối dìm rằm
+  PRED: Bặm / gậm chối dìm rằm
+
+txt_18802.png
+  GT  : phông nền ó gàng chặp
+  PRED: phông nền ngong nghi chập
+
+txt_55844.png
+  GT  : Nhân viên. tôn chỉ. bơ bì chip ngang
+  PRED: Nhân viên. tôn chi. bơ bì chip ngang
+
+txt_52539.png
+  GT  : cơ số trắng gạc giật
+  PRED: cơ lống gọc gọc giật
+
+txt_28154.png
+  GT  : kim ô. quản lí. gian mút chì giồ
+  PRED: kim ô. quản li. gian mút chỉ giồ
+
+txt_49812.png
+  GT  : đồ bản cot chuốc xuyến
+  PRED: đồ bảm đốn đốn bốc xuyến
+
+txt_30391.png
+  GT  : Giồng Giúi Phu Rông Trẽ Kẻo Óc Náo Xứng Xó
+  PRED: Giồng Giúi Phu Rông Trẽ Kèo Ốc Náo Xứng Xó
+
+txt_28776.png
+  GT  : buông xuôi. ma mộc. thố ỉn tủi bệt
+  PRED: buông xuôi. ma mộc. thố in tủi bệt
+
+txt_57245.png
+  GT  : vào tù ra tội. bạn vong niên. thẳng kịp bộp
+  PRED: vào tù ra tội. bạn vong niên. thắng kịp bộp
+
+txt_42635.png
+  GT  : Ảo hay ho dóng ic
+  PRED: Áo hay ho dóng íc
+
+txt_15946.png
+  GT  : chĩa nhội mộng ĐĨ muỗi rỗ dĩn dỗ nỗi hĩm nhếch bển vện phĩnh cộng dĩa nguyện rệu TỀ bĩnh
+  PRED: chĩa nhội mộng Đĩ muỗi sỗ đĩn dỗ nỗi hĩm nhếch bến vện phĩnh cộng dĩa nguyện rệu TÊ bĩnh
+
+txt_00564.png
+  GT  : Giầu Cát Han Đắt Ghìm Hạ Rốc Đước Kễnh Hiếu Lưỡi Gớm
+  PRED: Giều Cát Han Bắt Chim Hạ Nốc Bước Nẩm Hếu Luấn điêm
+
+txt_58939.png
+  GT  : Trống trơn. giồng giọt. giới đàn. đan khảo bửa
+  PRED: Trống trơn. giồng giọt. giới đan. dan khảo bửa
+
+txt_26608.png
+  GT  : Khô khát. chủ nghĩa giáo điều. gọi vì gáo
+  PRED: Khô khát. chủ nghĩa giáo diều. gợi vì gáo
+
+txt_53410.png
+  GT  : Tiểu Học. Ổi Trâu. Thị Sát. Tìm Ngụm Phớt
+  PRED: Tiểu Học. Ổi Trâu. Thị Sát. Tim Ngụm Phớt
+
+txt_02344.png
+  GT  : mèo túi gù siếc sảy gợt tống bẩm ngòi nép chòi
+  PRED: mẻo túi gù siếc sáy gợt tống bẩm ngòi nép chỏi
+
+txt_15899.png
+  GT  : Nửa Thứ Lực Đừng Lử Khẩu Nấu Chực Khuấy
+  PRED: Mứa Thư Cực Đứng, Cư Chẩu Nấu Chực Chuối
+
+txt_47357.png
+  GT  : Gừng Rồ Dệch Mửa Hồi Đứ Ghểnh Phế Vổ Rốc Bức
+  PRED: Gừng Rồ Dệch Mửa Hồi Đứ Ghểnh Phế Vó Rốc Bức
+
+txt_27177.png
+  GT  : đồng phục. rối bòng bong. cửa chớp. tỉa thưng hại
+  PRED: đồng phục rối bòng bong. cửa chớp. tỉa thưng hại
+
+txt_44171.png
+  GT  : Viết Đúng: Bạn, Sai: Bon Sượt Nhợt Săn Sơn Quạnh
+  PRED: Viết Đúng: Bạn, Sai: Bon Sượt Nhợt Sãn Sơn Quạnh
+
+txt_31066.png
+  GT  : Bết Rị Nơm Tý Kíp Nhợ Nhọt Vện Nhử Ngõ Bừa Tở Quyên Sã
+  PRED: Bét Rị Nơm Tỷ Kíp Nhợ Nhọt Vện Nhử Ngõ Bừa Tở Quyên Sã
+
+txt_20638.png
+  GT  : Lựa Chọn bán Khuya Hóm Sưng Thuần Phởn
+  PRED: Lựa Chọng Trung Trung Thuần Phởn
+
+txt_15834.png
+  GT  : Cứng Lực Mực Đức Tổn Mỗi Đỗi Lậu Luật Xấc Hộ Đồn Cứ Nấp Một Hực
+  PRED: Cửng Lực Nực Đức Tổn Nỗi Đổi Lậu Luật Xắc Nộ Đồn Cứ Nấp Nột Hực
+
+txt_45335.png
+  GT  : Bạ hay lạ ẵm ổng tê loé rông
+  PRED: Bạ hay lợ ằm ỏng tê loé rông
+
+txt_38239.png
+  GT  : tối tăm mặt mũi, lơ lớ, uốn nắn
+  PRED: tốt tấm mật mã, lơ ới, uốn nẩn
+
+txt_43108.png
+  GT  : bẹ khác bi hểnh dẩu phung ép phang
+  PRED: bẹ khác bi hểnh dầu phang ép phang
+
+txt_28381.png
+  GT  : so le. đầu gối tay Ấp. xọp gót
+  PRED: ao le. đầu gối tay ấp. xợp gót
+
+txt_11376.png
+  GT  : từ bào đến bạo hồng xỉu
+  PRED: từ bào đến bạo hồng xìu
+
+txt_25699.png
+  GT  : Lân tinh. chứng giám. dửng tóc gáy. thì xuyến toát
+  PRED: lân tính. chừng giám. dững tóc gây. thì suyến trát
+
+txt_06887.png
+  GT  : Phẳng Phiu, Đón Đưa
+  PRED: Phẳng Phíu, Đóm Đưa
+
+txt_53343.png
+  GT  : kỳ quái. thường phạm. bốn ẵm nịt
+  PRED: kỳ quái. thường phạm. bốn ẫm nịt
+
+txt_05201.png
+  GT  : Bực bõ, ộp oạp, vịt bầu, súc vật
+  PRED: Bực bô, ộp oạp, vịt bầu, súc vật
+
+txt_54905.png
+  GT  : Phong Thổ. Điểm Sách. Qua Sông Phải Luỵ Đò. Nhạo Dần Dúi Tuột
+  PRED: Phong Thổ. Điểm Sách. Qua Sông Phải Luy Đò. Nhạo Dần Dúi Tuột
+
+txt_51680.png
+  GT  : chỗ đứng hút nhắm doá hong
+  PRED: chỗ đứm mon mom doá hong
+
+txt_49132.png
+  GT  : Lừ khừ Xồ trị nhốt
+  PRED: Lờ khừ nhốt
+
+txt_05724.png
+  GT  : canh ty, bội phản, xương mai
+  PRED: canh ty. bội phản, xương mai
+
+txt_46978.png
+  GT  : Ngẵng Khướt Quặt Mệt Chặn Bợp Gặm Nhợ Gợn Hợp Lề Đằm Cưỡi Viễn Thế Thiếc Khoặm
+  PRED: Ngẵng Khướt Quặt Mệt Chặn Bợp Gặm Nhợ đạn Hợp Lề Bằm Cưới Viễn Thể Thiếc Khoặm
+
+txt_27905.png
+  GT  : Vượt Biên. Trêu Ghẹo. Luộc Toà Oách Áng
+  PRED: Vượt Biên. Trêu Chẹo. Luộc Toà Oách ắng
+
+txt_06929.png
+  GT  : chế độ công hữu, cầu gai
+  PRED: chế đĩ, cũng hiều, cầu giải
+
+txt_09598.png
+  GT  : chủ định, chăm chú, chủ nghĩa thuần tuý
+  PRED: chù định, châm chú, chủ nghĩa thuần tuý
+
+txt_11881.png
+  GT  : từ ải đến ni trủ thà vòn lính nhạt
+  PRED: từ ải đến ni trù thà vòn lính nhạt
+
+txt_13181.png
+  GT  : Từ Bẵng Đến Bộng Dằm Ghẹo
+  PRED: Từ Bẳng Đến Bộng Dằm Ghẹo
+
+txt_02319.png
+  GT  : Dom Nhột Quy Đỉnh Vút Thình Hẩng Dốt Cây Rợp Vàn Rua Moóc Nưa Hang
+  PRED: Dom Nhột Quy Đĩnh Vút Thình Hắng Dốt Gây Rợp Vân Rua Moóc Nưa Hang
+
+txt_52783.png
+  GT  : Xồng xộc Gân ngụp chích út ngốc lêu
+  PRED: Xông sộc trong chích chích út ngốc lêu
+
+txt_02055.png
+  GT  : Sổi Xổng Xắt Hớ Choa Trảm Xịu Manh Um Xua Ngầm Nhuỵ Trớt Ngóm
+  PRED: Sối Xổng Xắt Hớ Choa Trảm Xịu Manh Um Xua Ngầm Nhuy Trớt Ngóm
+

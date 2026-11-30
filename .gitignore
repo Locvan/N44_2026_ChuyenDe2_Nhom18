@@ -136,3 +136,13 @@ dmypy.json
 
 # Cython debug symbols
 cython_debug/
+
+# Project datasets, weights, checkpoints & unused files (too large or excluded for GitHub)
+train folder/
+train_finetune_test/
+valid_finetune_test/
+weights/
+checkpoint/
+detectors/
+compare_detectors.ipynb
+test_img_2.webp

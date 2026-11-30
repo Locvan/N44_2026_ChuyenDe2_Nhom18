@@ -1,0 +1,264 @@
+mcocr_public_145014pvsrm_5.jpg
+  GT  : 8.000
+  PRED: 8,000
+
+mcocr_public_145013kaedt_1.jpg
+  GT  : ĐC: 212 Đường Trần Phú-Cẩm Phả
+  PRED: ĐC: 212 Đường Trần Phú - Cẩm Phả
+
+mcocr_public_145013cllbf_3.jpg
+  GT  : Tổng tiền:
+  PRED: Tổng tiền
+
+mcocr_public_145014umhqi_0.jpg
+  GT  : Du an Dau tu xay dung Khu nha o Hi Brand
+  PRED: Du an Dau tu xay dung khu nha o HL bi chu
+
+mcocr_public_145014hxoeu_0.jpg
+  GT  : THE COFFEE HOUSE
+  PRED: THE COFFEE HQUSE
+
+mcocr_public_145014rczsi_5.jpg
+  GT  : HỒNG TIẾN PHẢI T.TOÁN
+  PRED: TỔNG TIỀN PHẢI T.TOÁN
+
+mcocr_public_145014fbeqa_1.jpg
+  GT  : VM+ QNH Tổ 7, khu Minh Tiến A
+  PRED: VM+QNH Tổ 7, Khu Minh Tiến A
+
+mcocr_public_145014uqhki_0.jpg
+  GT  : Ngày: 22-07-2020
+  PRED: Ngày: 27-07-2020
+
+mcocr_public_145014nuiop_6.jpg
+  GT  : 28:29:45
+  PRED: 20:29:45
+
+mcocr_public_145014tetea_4.jpg
+  GT  : 35,500 35,500
+  PRED: 35,500
+
+mcocr_public_145014zppme_2.jpg
+  GT  : Tong so tien thanh toan:
+  PRED: 1060, queu, uat, os buoi
+
+mcocr_public_145014egqdh_0.jpg
+  GT  : VinCommerce
+  PRED: RUBUNG THUY NGẠI THỊ THỊ NHẠNH
+
+mcocr_public_145014buspt_2.jpg
+  GT  : Hoá Trần Phú, phường Cảnh Tây - Thành phố Cẩm
+  PRED: 104 Trần Ph: phường Cẩm Tây - Thành phố Cẩm
+
+mcocr_public_145013uqtmx_5.jpg
+  GT  : 0đ
+  PRED: Ođ
+
+mcocr_public_145014pvsrm_3.jpg
+  GT  : Ngày 13/08/2020 - Giờ: 18:41
+  PRED: Ngày: 13/08/2020 - Giờ: 18:41
+
+mcocr_public_145014beisj_6.jpg
+  GT  : 33,813.00
+  PRED: 33.813,00
+
+mcocr_public_145014cgzmv_3.jpg
+  GT  : Tổng tiền:
+  PRED: Tổng tiền
+
+mcocr_public_145014emepc_3.jpg
+  GT  : Đồng số thanh toán
+  PRED: ổng số thanh toán:
+
+mcocr_public_145013lxunp_1.jpg
+  GT  : VM+QNH 10604062 Trần Phú
+  PRED: VM+QNH 1060-1062 Trần Phú
+
+mcocr_public_145014ftvdj_2.jpg
+  GT  : Thời gian 10:44:08-15/08/2020
+  PRED: Thời gian: 10:44:08 - 15/08/2020
+
+mcocr_public_145014oaduc_2.jpg
+  GT  : Ngày: 12/08/2020-15:20
+  PRED: Ngày: 12/08/2020 - 15:20
+
+mcocr_public_145013giwqv_2.jpg
+  GT  : 400.000
+  PRED: 400,000
+
+mcocr_public_145014tpwuk_0.jpg
+  GT  : VHai
+  PRED: PHẢ
+
+mcocr_public_145014bqglf_0.jpg
+  GT  : HỒNG TIẾN PHẢI T.TOÁN
+  PRED: TỔNG TIỀN PHẢI T.TOÁN
+
+mcocr_public_145014ybclw_5.jpg
+  GT  : HỒNG TIỀN PHẢI T.TOÁN
+  PRED: TỔNG TIỀN PHẢI T.TOÁN
+
+mcocr_public_145014skpym_3.jpg
+  GT  : TỔ 8, khu 3B, P.CẨM TRUNG
+  PRED: TO 8 KHU 3B P CAM TRUNG
+
+mcocr_public_145013shpih_1.jpg
+  GT  : Coop xtra
+  PRED: coop Chan tra
+
+mcocr_public_145014wpplc_3.jpg
+  GT  : TP.Cẩm Phả, T.Quảng Ninh
+  PRED: TP. Cẩm Phả, T.Quảng Ninh
+
+mcocr_public_145014nmqkb_2.jpg
+  GT  : Số 112 Thanh Miện, P. Cẩm Thành
+  PRED: Số 112 Thanh Niên, P. Cẩm Thành
+
+mcocr_public_145014hyfyd_3.jpg
+  GT  : TẠI QUẦY
+  PRED: TẠI QUÁY
+
+mcocr_public_145014bwelu_1.jpg
+  GT  : VM+QNH Dự án KDC lấn biển cọc 6
+  PRED: VM+QNH Dự án KDC lấn biền cọc 6
+
+mcocr_public_145014zqryn_2.jpg
+  GT  : Khu DC B cọc 5 P.Cẩm Sơn
+  PRED: DA khu DCLB cọc 8, P. Cẩm Sơn
+
+mcocr_public_145014bqglf_3.jpg
+  GT  : VMH+QNH 112 Thanh Niên
+  PRED: VM+QNH 112 Thanh Niên
+
+mcocr_public_145013vullg_3.jpg
+  GT  : .SỐ 1060-1062 TRẦN PHÚ. P. C
+  PRED: SỐ 1060-1062 TRẦN PHÚ, P.C
+
+mcocr_public_145014uzdqt_0.jpg
+  GT  : TÊN ĐẠI LÝ
+  PRED: ĐẾN DẠI LÝ:
+
+mcocr_public_145014zxdlo_2.jpg
+  GT  : NGÀY
+  PRED: NGÀY:
+
+mcocr_public_145014xdscr_1.jpg
+  GT  : VM+ QNH Dự án KDC lần biển coc 6
+  PRED: VM+QNH Dự án KDC lấn biến cọc 6
+
+mcocr_public_145014jizcq_2.jpg
+  GT  : Ngày: 09/08/2020-17:
+  PRED: Ngày: 09/08/2020 - 17:
+
+mcocr_public_145014bfwhz_1.jpg
+  GT  : VM+QNH Số 463 Tổ 66 Khu Diêm Thuỷ
+  PRED: VM+QNH Số 463 Tổ 66 Khu Diêm Thủy
+
+mcocr_public_145013uomce_2.jpg
+  GT  : Thời gian 20:14:21 - 14/08/2020
+  PRED: Thời gian: 20:14:21 - 14/08/2020
+
+mcocr_public_145013ebiff_2.jpg
+  GT  : Số 10604062 Đường Trần Phú
+  PRED: Số 1060-1062 Đường Trần Phú
+
+mcocr_public_145014ajita_2.jpg
+  GT  : DA khu DCLB coc 8, P. Cẩm Sơn
+  PRED: DA khu DCLB coc 6, P. Cẩm Sơn
+
+mcocr_public_145013ypdox_2.jpg
+  GT  : Ngày: 16/08/2020-16:23
+  PRED: Ngày: 18/08/2020 - 16:23
+
+mcocr_public_145013pqnzb_3.jpg
+  GT  : Tổng cộng :
+  PRED: Tổng cộng:
+
+mcocr_public_145014bfesf_4.jpg
+  GT  : 16,600 16,600
+  PRED: 16,600
+
+mcocr_public_145014ymhqd_3.jpg
+  GT  : TP.Cẩm Phả, Quảng Ninh
+  PRED: TP. Cẩm Phả, Quảng Ninh
+
+mcocr_public_145014wymgj_1.jpg
+  GT  : Thôn Phú Thuỵ, Xã Phú Thị, Huyện Gia Lâm, TP Hà Nội
+  PRED: Thôn Phú Thuỵ, Xã Phủ Thị, Huyện Gin Lâm, TP Hà Nội
+
+mcocr_public_145014hjsxj_1.jpg
+  GT  : Tang 1, SH42 - Toa K3, Cong trinh chung cu
+  PRED: Trans chuy trung trung trung trung nguy
+
+mcocr_public_145014yfnqu_2.jpg
+  GT  : Ngày : 17/08/2020 - Giờ: 19:37
+  PRED: Ngày: 17/08/2020 - Giờ: 19:37
+
+mcocr_public_145013gguch_3.jpg
+  GT  : P.Cẩm Bình, TP. Cẩm Pha, QNH
+  PRED: P. Cẩm Bình, TP. Cẩm Phả, QNH
+
+mcocr_public_145014uqhki_1.jpg
+  GT  : Linh kiện Điện Tử 3M cho.com.vn
+  PRED: Lnh Kiến Diện Tâm Chọt rohn vn
+
+mcocr_public_145014cmafd_1.jpg
+  GT  : VM+QNH 10604062 Trần Phú
+  PRED: VM+QNH 1060-1062 Trần Phú
+
+mcocr_public_145013dxavh_1.jpg
+  GT  : VM+ QNH 112 Thanh Niên
+  PRED: VM+QNH 112 Thanh Niên
+
+mcocr_public_145014cwfup_0.jpg
+  GT  : VM + CNH Tổ 7, Khu Minh Tiến A
+  PRED: VM+QNH Tổ 7, Khu Minh Tiến A
+
+mcocr_public_145014ivclx_4.jpg
+  GT  : 87 000
+  PRED: 87.000
+
+mcocr_public_145013mqmzy_2.jpg
+  GT  : DA khu DCLB cọc 6,P.Cẩm Sơn
+  PRED: DA khu DCLB cọc 6, P. Cẩm Sơn
+
+mcocr_public_145014wjhib_1.jpg
+  GT  : VM+QNH 1060-1060-1062 Trần Phú
+  PRED: VM+QNH 1060-1062 Trần Phú
+
+mcocr_public_145014foulc_3.jpg
+  GT  : Tổng số thanh toán
+  PRED: Tổng số thanh toán:
+
+mcocr_public_145014ofdxo_3.jpg
+  GT  : .DỰ ÁN KHU DÂN CƯ LẤN BIỂN
+  PRED: DỰ ĂM KHU DÂN CU LÁN BIẾN
+
+mcocr_public_145013kzjew_1.jpg
+  GT  : Mi Phạm Ngọc Thạch
+  PRED: Trình Việt Phả Phản Ngọc Thanh Thạch
+
+mcocr_public_145013rmrji_3.jpg
+  GT  : Tổng cộng :
+  PRED: Tổng cộng:
+
+mcocr_public_145014cmafd_2.jpg
+  GT  : Số 10804082 Đường Trần Phú
+  PRED: Số 1060-1062 Đường Trần Phú
+
+mcocr_public_145014nuiop_2.jpg
+  GT  : ĐỊA CHỈ ĐẠI LÝ :
+  PRED: ĐỊA CHỈ ĐẠI LÝ:
+
+mcocr_public_145014slmit_3.jpg
+  GT  : P.Cẩm Bình, TP Cẩm Phả, QNH
+  PRED: P. Cẩm Bình, TP. Cẩm Phả, QNH
+
+mcocr_public_145013yavpz_1.jpg
+  GT  : VM+ QNH 12 Thanh Niên
+  PRED: VM+QNH 112 Thanh Niên
+
+mcocr_public_145014nrger_2.jpg
+  GT  : Ngày : 13/08/2020 10:41
+  PRED: Ngày: 13/08/2020 - 10:41
+

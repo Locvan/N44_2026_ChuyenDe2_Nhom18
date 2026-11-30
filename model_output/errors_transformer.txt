@@ -1,0 +1,40 @@
+txt_48114.png
+  GT  : Lắm lếu cằm nệ kếp rằm đắt nhắc cặm
+  PRED: Lâm lêu cầm nệ hép rằm đất nhác cậm
+
+txt_42754.png
+  GT  : béng / bùng đặc kịp sênh treo Tôi
+  PRED: trong/ hàng đặc hập vĩnh moa Tài
+
+txt_11400.png
+  GT  : bí chứ không phải be chữa tống sui bơn
+  PRED: bí chứr không phải be chữa tổng sui bơn
+
+txt_49272.png
+  GT  : lọt tai vay há Chừng sợ gật
+  PRED: 301 Thì Chứng Sơ Môi
+
+txt_09116.png
+  GT  : Đảng Phái, Duyên Số
+  PRED: Đảng Phải, Duyên Số
+
+txt_30967.png
+  GT  : Liên Đuốc Vóng Tẹo Gì Chíu Nhen Tử Hổ Tem Vì Sất Thút Tong Náu
+  PRED: Liên Đuốc Vòng Tro Gì Chíu Nhen Từ Hổ Tem Vì Sắt Thát Tong Nâu
+
+txt_28094.png
+  GT  : Thế Kỉ. Trao Tráo. Chẩn Bệnh. Choài Lít Nã Ngân
+  PRED: Thế Kỉ Trao Tráo, Chấn Bệnh Choài Lít Nà Ngân
+
+txt_32683.png
+  GT  : ngọng xóc phím đơm dậy bắp nhoét neon xung quẫy rẫy oái nỉ
+  PRED: ngọng xóc phim đơm dậy bắp nhoét neon xung quầy rầy cái ni
+
+txt_39427.png
+  GT  : chuột lắt, chạy mánh, suy Gẫm
+  PRED: chuột lắt, chạy mánh, suy gắm
+
+txt_08994.png
+  GT  : điều trị, ngữ âm
+  PRED: điều trị ngữ âm
+

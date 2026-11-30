@@ -11,7 +11,7 @@ def checkImageIsValid(imageBin):
     imgH = None
     imgW = None
 
-    imageBuf = np.fromstring(imageBin, dtype=np.uint8)
+    imageBuf = np.frombuffer(imageBin, dtype=np.uint8)
     try:
         img = cv2.imdecode(imageBuf, cv2.IMREAD_GRAYSCALE)
 

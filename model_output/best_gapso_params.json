@@ -1,0 +1,9 @@
+{
+  "model": "vgg_transformer",
+  "clahe_clip": 0.0,
+  "sharpen": 0.0,
+  "gamma": 1.0645,
+  "pad_ratio": 0.0,
+  "test_wer_before": 17.82,
+  "test_wer_after": 17.65
+}
